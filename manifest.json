@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Melvin Downloader Integration",
+  "version": "2.0",
+  "description": "Send downloads, links and media to Melvin Downloader.",
+  "permissions": ["contextMenus", "downloads", "storage", "cookies"],
+  "host_permissions": ["http://127.0.0.1:9614/*", "http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js", "scripts": ["background.js"] },
+  "action": { "default_title": "Melvin Downloader - click to toggle download capture" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "browser_specific_settings": { "gecko": { "id": "melvin-downloader@example.local" } }
+}
